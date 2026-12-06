@@ -1,3 +1,8 @@
+> [!WARNING]
+> **Цей репозиторій переїхав у монорепо [KFDX (KinoForge Digital Experience)](https://github.com/thecapibara/KFDX)!**
+> Активна розробка та нові релізи (`rdx-tv-v*`) тепер у [`apps/rdx-tv`](https://github.com/thecapibara/KFDX/tree/main/apps/rdx-tv).
+> Завантажити найновіші збірки можна на **[KFDX Releases](https://github.com/thecapibara/KFDX/releases)**.
+
 # RDX-TV. v2 — Lightweight Smart TV Streaming Client
 
 <p align="center">
